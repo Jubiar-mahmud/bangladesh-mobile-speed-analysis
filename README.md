@@ -2,7 +2,7 @@
 
 How fast is mobile internet in each of Bangladesh's 64 districts? I used Ookla's open speed-test data, SQL (DuckDB) and Python to answer that, and to find out where the country's connection is weakest.
 
-🗺️ **[Open the interactive map](https://jubiar-mahmud.github.io/bangladesh-mobile-speed-analysis/bd_speed_map.html)** (hover over a district to see its numbers)
+🗺️ **[Open the interactive map](https://jubiar-mahmud.github.io/bangladesh-mobile-speed-analysis/bd_speed_map%20(3).html)** (hover over a district to see its numbers)
 
 ![District map of median mobile download speed](images/map_preview.png)
 
@@ -165,9 +165,6 @@ The three middle groups are only 2–3 Mbps apart, so the clearest signal is the
 ## Next steps
 
 - [x] Compare 2022–2025: is Bangladesh getting faster?
-- [ ] Cell coverage vs speed (OpenCelliD): does 4G cell density explain the east–west flip?
-- [ ] Urban vs rural: how much faster are city tiles?
-- [ ] One-page PDF report
 
 ---
 
